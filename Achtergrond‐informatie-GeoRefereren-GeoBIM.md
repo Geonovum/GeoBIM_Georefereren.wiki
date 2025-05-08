@@ -9,6 +9,11 @@ Welkom op de wiki van Georefereren GeoBIM!
     * [levels van georefereren](https://github.com/dd-bim/City2BIM/wiki/IFCGeoRefChecker)
 
 * [ronde tafel discussie TU Delft](https://www.geobimexperts.nl/kennis/blog/ifc-tud)
+
+
+* [Bim Basis ILS](https://www.digigo.nu/ilsen-en-richtlijnen/bim-basis-ils/3-2-lokale-positie/)
+* [BIM Basis Infra](https://www.digigo.nu/ilsen-en-richtlijnen/bim-basis-infra/3-4-referentiepunt-lokaal-nulpunt/)
+
 # Voorbeeld software 
 
 
