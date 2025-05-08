@@ -8,7 +8,7 @@ Welkom op de wiki van Georefereren GeoBIM!
 * [City2BIM Dresden](https://github.com/dd-bim/City2BIM/tree/master)
     * [levels van georefereren](https://github.com/dd-bim/City2BIM/wiki/IFCGeoRefChecker)
 
-
+* [ronde tafel discussie TU Delft](https://www.geobimexperts.nl/kennis/blog/ifc-tud)
 # Voorbeeld software 
 
 
