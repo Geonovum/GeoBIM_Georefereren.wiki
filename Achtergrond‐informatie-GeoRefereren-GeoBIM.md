@@ -6,9 +6,11 @@ Welkom op de wiki van Georefereren GeoBIM!
 * [User Guide for Geo-referencing in IFC, Buildingsmart Australia](https://www.buildingsmart.org/wp-content/uploads/2020/02/User-Guide-for-Geo-referencing-in-IFC-v2.0.pdf)
 
 * [City2BIM Dresden](https://github.com/dd-bim/City2BIM/tree/master)
-    * [levels van georefereren](https://github.com/dd-bim/City2BIM/wiki/IFCGeoRefChecker)
+    * [levels van georefereren git](https://github.com/dd-bim/City2BIM/wiki/IFCGeoRefChecker)
+    * [levels van georefereren paper](https://bpb-ap-se2.wpmucdn.com/blogs.unimelb.edu.au/dist/5/192/files/2020/09/wg-4-2-4-01-clemen-gorne-kaiser.pdf)
 
 * [ronde tafel discussie TU Delft](https://www.geobimexperts.nl/kennis/blog/ifc-tud)
+* [onderzoek naar georefereren in BIM TU Delft](https://isprs-archives.copernicus.org/articles/XLVIII-4-W11-2024/41/2024/isprs-archives-XLVIII-4-W11-2024-41-2024.pdf)
 
 
 * [Bim Basis ILS](https://www.digigo.nu/ilsen-en-richtlijnen/bim-basis-ils/3-2-lokale-positie/)
